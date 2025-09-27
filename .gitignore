@@ -1,0 +1,12 @@
+# .ignore file for excluding library and environment files
+__pycache__/
+env/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+Lib/
+Scripts/
+site-packages/
+*.dist-info/
